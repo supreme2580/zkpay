@@ -1,0 +1,16 @@
+[package]
+name = "pool"
+version = "0.1.0"
+edition = "2024_07"
+
+[dependencies]
+starknet = "2.14.0"
+assert_macros = "2.14.0"
+verifier = { path = "../verifier" }
+openzeppelin_token = { git = "https://github.com/OpenZeppelin/cairo-contracts.git", tag = "v1.0.0" }
+
+[dev-dependencies]
+snforge_std = "0.53.0"
+
+[[target.starknet-contract]]
+casm = true

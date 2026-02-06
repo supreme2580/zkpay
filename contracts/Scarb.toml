@@ -1,0 +1,2 @@
+[workspace]
+members = ["verifier", "pool", "mint_example"]

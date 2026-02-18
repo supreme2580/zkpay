@@ -42,6 +42,12 @@ verification_key.json
 *_cpp/
 *_python/
 
+# Allow circuit artifacts in frontend (needed for in-browser proving)
+!frontend/public/circuits/
+!frontend/public/circuits/*.wasm
+!frontend/public/circuits/*.zkey
+!frontend/public/circuits/verification_key.json
+
 # Cairo/Scarb build artifacts
 target/
 **/target/

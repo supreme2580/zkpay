@@ -136,6 +136,11 @@ cp .env.example .env.local
 npm run dev
 ```
 
+### Deployed Contract Addresses (Starknet Sepolia)
+*   **WBTC Token**: `0x073f419715bf83f4fb40325052d34a8dd477bc6a0af788ed98d9754e0d1cd241`
+*   **Groth16 Verifier**: `0x07dd1b1e5a31daac2e43e105b95c83ec20b909e0b68053ce2c244b1fcaaf81c1`
+*   **ShieldedPool**: `0x0620bc4942a2cd2c5bb453b8525c24fb4aa3ab04cdf74a20e774f3ebef9b3a93`
+
 ---
 
 ## 🎨 Mint Example (Callback Demo)

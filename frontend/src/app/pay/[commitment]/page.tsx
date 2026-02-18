@@ -25,7 +25,8 @@ function PaymentContent() {
   const { sendAsync: payInvoice } = useSendTransaction({ calls: [] });
 
   const handlePayment = async () => {
-    if (!commitment || !amount) return;
+    const commitmentStr = Array.isArray(commitment) ? commitment[0] : commitment;
+    if (!commitmentStr || !amount) return;
     setLoading(true);
     try {
       const amtBI = BigInt(Math.floor(parseFloat(amount) * 10 ** 8));
@@ -41,8 +42,8 @@ function PaymentContent() {
           contractAddress: POOL_ADDRESS,
           entrypoint: "deposit",
           calldata: [
-            safeHex(BigInt(commitment) & mask), 
-            safeHex(BigInt(commitment) >> 128n), 
+            safeHex(BigInt(commitmentStr) & mask), 
+            safeHex(BigInt(commitmentStr) >> 128n), 
             safeHex(amtBI & mask), 
             safeHex(amtBI >> 128n)
           ],
